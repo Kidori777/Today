@@ -56,6 +56,17 @@ h2::after{content:"";display:block;width:70px;height:5px;background:var(--sky);m
 .js .rv{opacity:0;transform:translateY(32px);transition:opacity .8s ease,transform .8s ease}
 .js .rv.in{opacity:1;transform:none}
 
+/* 일시·장소 */
+#place{padding-top:50px}
+.pl{background:var(--card);border-radius:16px;padding:24px 22px;box-shadow:0 10px 30px rgba(30,90,140,.12);border-top:6px solid var(--sky)}
+.pl dl div{display:flex;gap:16px;align-items:baseline;padding:12px 0;border-bottom:1.5px solid #cfe3f2}
+.pl dl div:last-child{border-bottom:0}
+.pl dt{flex:none;width:54px;font-weight:900;color:var(--teal);font-size:18px}
+.pl dd{font-weight:700;font-size:19px;color:var(--ink);line-height:1.6}
+.map{display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:12px 20px;border-radius:10px;transition:transform .2s}
+.map svg{width:18px;height:18px}
+@media(hover:hover){.map:hover{transform:translateY(-2px)}}
+
 /* 순서 */
 .tl{list-style:none;position:relative;border-top:2px solid var(--ink);margin-top:10px}
 .tl::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:#dcecf8;z-index:2}
@@ -132,6 +143,18 @@ footer .fo{height:clamp(110px,22vw,200px);background:url(data:image/jpeg;base64,
 
 <main class="wrap">
 
+  <section id="place">
+    <div class="pl rv">
+      <dl>
+        <div><dt>일시</dt><dd>2026.12.13 AM 11:00</dd></div>
+        <div><dt>장소</dt><dd>사하구 하신번영로 201번길 10, 2층</dd></div>
+      </dl>
+      <a class="map" href="https://map.naver.com/p/search/%EC%82%AC%ED%95%98%EA%B5%AC%20%ED%95%98%EC%8B%A0%EB%B2%88%EC%98%81%EB%A1%9C%20201%EB%B2%88%EA%B8%B8%2010" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.800 7 12 7 12z"/><rect x="10" y="8" width="4" height="4"/></svg>지도 보기
+      </a>
+    </div>
+  </section>
+
   <section id="order">
     <h2 class="rv">복음집회<br>순서를 안내합니다.</h2>
     <ol class="tl rv" id="tl">
@@ -171,7 +194,7 @@ footer .fo{height:clamp(110px,22vw,200px);background:url(data:image/jpeg;base64,
 <div id="lb" role="dialog" aria-label="악보 크게 보기"><button class="x" type="button">닫기</button><img alt=""></div>
 
 <footer>
-  <div class="ft">부산교회<small>2026.12.13 AM 11:00</small></div>
+  <div class="ft">부산교회<small>2026.12.13 AM 11:00</small><small>사하구 하신번영로 201번길 10, 2층</small></div>
   <div class="fo"></div>
 </footer>
 
